@@ -1,11 +1,11 @@
 Krakend XML
 ====
 
-Enable XML encoding in the [Lura Project](github.com/luraproject/lura)
+Enable XML encoding in KrakenD and the [Lura Project](https://luraproject.org/). See [supported encodings](https://www.krakend.io/docs/backends/supported-encodings/).
 
 ## Documentation
 
-For more details, check the auto-generated documentation: https://godoc.org/github.com/krakend/krakend-xml
+For more details, check the Go reference: https://pkg.go.dev/github.com/krakend/krakend-xml/v3
 
 ## Using it
 
